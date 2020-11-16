@@ -1,0 +1,3 @@
+## **Backtracking**
+
+En el proceso de creación de la matrix principal sobre la cual se maneja el videojuego, se utiliza el algoritmo de Backtracking ...

@@ -5,6 +5,9 @@ Los personajes van a poder ejecutar acciones como esconderse, buscar power ups, 
 Durante el juego aparecerán diferentes power ups que brindarán una pequeña ventaja al personaje que lo recolecte. Estos serán:
 
 ● Bomba Cruz: hace que la próxima bomba que se coloca explote en cruz de pared a pared y no con un rango limitado.
+
 ● Curaciones: otorga una vida extra al personaje siempre y cuando no se excedan tres vidas.
+
 ● Escudo: este estará habilitado por 10 segundos y permite que el jugador sea inmune durante ese tiempo de tal forma que si explota una bomba y está en el rango de esta no se le reste una vida.
+
 ● Zapato: permite que al acercarse a una bomba el jugador logre "patearla" y de esta forma la bomba desaparece de su posición actual y reaparece en otra posición aleatoria.

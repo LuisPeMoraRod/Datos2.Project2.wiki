@@ -1,4 +1,4 @@
-Matrix
+## **Matrix**
 Consists of a list of lists, it is the most important part of the game because everything that changes during it is based on the main matrix. It was useful for the control of the GUI too because the matrix contains strings of the objects located on every single cell of the board. After every movement the board is updated based on the new values of the matrix, this allowed us to separate the GUI code from the functionality of it.
-Lists
+## **Lists**
 This data structure is frequently used in the program. Every movement done by the AI needs a list of movements that then were written and executed by the enemy. In fact, the A* method receives two points from the matrix and returns the list of movements the enemy has to do to get there. Another usage that we gave to this data structure is the Genetic Algorithm, in order to maintain the proportions in the chromosomes of each enemy, the usage of lists was convenient because it allowed an easy crossover and mutation. 
